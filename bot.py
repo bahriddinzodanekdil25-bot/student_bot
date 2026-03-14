@@ -18,7 +18,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 
 # ──────────────────────────────────────────────
-TOKEN = os.getenv("BOT_TOKEN", "ВАШ_ТОКЕН_ЗДЕСЬ")
+TOKEN = os.getenv("BOT_TOKEN", "8637873001:AAE2T8yZV2yMgWAug6JL8d_zNy_Ejw9iqlI")
 # ──────────────────────────────────────────────
 
 bot = Bot(token=TOKEN)
